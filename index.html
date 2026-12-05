@@ -2,42 +2,53 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Acesso VIP | Kaduh</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="KADUH BLACK — acesso exclusivo.">
+<meta property="og:title" content="KADUH BLACK | Acesso VIP">
+<meta property="og:description" content="Acesse o canal de contato exclusivo.">
+<title>KADUH BLACK | Acesso VIP</title>
 <style>
 *{box-sizing:border-box}
+:root{color-scheme:dark}
 body{
-margin:0;min-height:100vh;display:grid;place-items:center;
-padding:20px;background:radial-gradient(circle at top,#123d27,#050807 70%);
-font-family:Arial,sans-serif;color:white
+ margin:0;min-height:100vh;padding:26px 16px;display:flex;align-items:center;justify-content:center;
+ background:#080808;color:#f5f5f5;font-family:Arial,Helvetica,sans-serif;
 }
-.card{
-width:100%;max-width:380px;text-align:center;
-padding:40px 25px;border:1px solid #1e7544;
-border-radius:22px;background:#0a120e;
-box-shadow:0 0 35px #00ff6630
+.page{width:100%;max-width:460px;text-align:center}
+.topline{font-size:10px;letter-spacing:5px;color:#d2d2d2;margin:0 0 18px}
+.poster{
+ width:100%;display:block;border-radius:15px;border:1px solid #6d171b;
+ box-shadow:0 12px 50px #b20e1d35;
 }
-.vip{color:#00ff78;letter-spacing:5px;font-size:12px}
-h1{font-size:30px;margin:28px 0 15px}
-p{color:#aab8af;line-height:1.7}
-.btn{
-display:block;margin-top:30px;padding:18px;
-background:#00d66a;color:#041008;
-border-radius:12px;text-decoration:none;font-weight:bold
+h1{font-size:clamp(34px,10vw,52px);line-height:1;margin:23px 0 8px;font-weight:900;letter-spacing:2px}
+h1 span{color:#e51d2a}
+.subtitle{font-size:12px;letter-spacing:4px;color:#bdbdbd;margin:0 0 16px}
+.copy{font-size:14px;line-height:1.6;color:#c6c6c6;margin:18px auto 22px;max-width:330px}
+.cta{
+ display:block;padding:18px 16px;border-radius:10px;text-decoration:none;font-weight:900;
+ letter-spacing:1.5px;color:#fff;background:linear-gradient(110deg,#8d080f,#ed1c2b,#970b13);
+ border:1px solid #ff5962;box-shadow:0 0 24px #e51d2a45;transition:transform .2s,box-shadow .2s
 }
-.footer{margin-top:28px;color:#607368;font-size:10px}
+.cta:active{transform:scale(.98)}
+.money-wrap{margin-top:24px}
+.money-wrap img{width:100%;display:block;border-radius:12px;border:1px solid #333}
+.caption{font-size:10px;letter-spacing:3px;color:#888;margin-top:20px}
+@media(min-width:600px){body{padding:40px 20px}}
 </style>
 </head>
 <body>
-<div class="card">
-<div class="vip">✦ ACESSO EXCLUSIVO ✦</div>
-<h1>BOA, KADUH!! 🫣😈</h1>
-<p>Você encontrou a entrada VIP.<br>
-Clique abaixo para solicitar seu acesso.</p>
-<a class="btn" href="https://wa.me/5589994540766?text=boa%20KADUH!!%20Quero%20entrar%20no%20seu%20GP%20e%20adquirir%20suas%20NFS%20%F0%9F%AB%A3%F0%9F%98%88">
-ENTRAR NO WHATSAPP ↗
-</a>
-<div class="footer">PRIVATE ACCESS • KADUH</div>
-</div>
+<main class="page">
+ <p class="topline">PRIVATE ACCESS • EXCLUSIVE</p>
+ <img class="poster" src="kaduh-black-poster.png" alt="Arte KADUH BLACK enviada pelo administrador">
+ <h1>KADUH <span>BLACK</span></h1>
+ <p class="subtitle">ACESSO VIP</p>
+ <p class="copy">Você encontrou a entrada. Toque abaixo para falar diretamente com Kaduh pelo WhatsApp.</p>
+ <a class="cta" href="https://wa.me/5589994540766?text=boa%20KADUH!!%20Quero%20entrar%20no%20seu%20GP%20e%20adquirir%20suas%20NFS%20%F0%9F%AB%A3%F0%9F%98%88">ENTRAR NO WHATSAPP ↗</a>
+ <div class="money-wrap">
+  <img src="kaduh-money.png" alt="Foto com cédulas de real e arte KADUH BLACK enviada pelo administrador">
+ </div>
+ <p class="caption">KADUH BLACK • PRIVATE ACCESS</p>
+</main>
 </body>
 </html>
